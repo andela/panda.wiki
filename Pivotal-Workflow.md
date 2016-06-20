@@ -1,4 +1,4 @@
-****We use Pivotal Tracker as our project management tool. Our workflow for Pivotal Tracker follows.
+We use Pivotal Tracker as our project management tool. Our workflow for Pivotal Tracker is as ********follows.
 
 ## Story Creation
 The trainer is responsible for the direction of the project and hence creation of most stories on Pivotal Tracker. Team members are encouraged to create their own stories to solve issues when they arise and are not present among current stories. It is crucial to fill all details of the story, but most importantly specify the tasks under the story. 
