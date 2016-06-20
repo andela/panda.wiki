@@ -1,3 +1,3 @@
 # Panda
 
-Panda is a ranking algorithm that identifies the ranking of sites and prevents the lower ranking sites from being displayed before the higher ranking sites.
+Panda is an application that helps you to keep track of clicks, taps and scrolling behaviour on your website. This helps you analyse what the users are most interested in.
