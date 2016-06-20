@@ -1,16 +1,19 @@
 ## Git Branches 
 
-# Creating a feature branch
+### Creating a feature branch
 
 When starting work on a new feature, branch off from the develop branch.
 
 `$ git checkout -b myfeature develop`
 
-#Incorporating a finished feature on develop 
+### Incorporating a finished feature on develop 
 
 Finished features may be merged into the develop branch to definitely add them to the upcoming release:
 
 `$ git checkout develop`
+
 `$ git merge --no-ff myfeature`
+
 `$ git branch -d myfeature`
+
 `$ git push origin develop`
