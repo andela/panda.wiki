@@ -11,6 +11,7 @@ When starting work on a new feature, branch off from the develop branch.
 Finished features may be merged into the develop branch to definitely add them to the upcoming release:
 
 `$ git checkout develop`
+> Switched to branch 'develop'
 
 `$ git merge --no-ff myfeature`
 
