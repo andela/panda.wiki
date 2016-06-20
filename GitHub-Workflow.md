@@ -58,7 +58,7 @@ All feature branches should adopt a prefix _feature/_followed by the branch or f
 
 All Hot Fix branches should adopt a prefix _hotfix-_ followed by issue number:
 
-> hotfix-<issues-number>
+> hotfix-`issues-number`
 
 
 
