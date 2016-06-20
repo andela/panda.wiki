@@ -4,4 +4,5 @@
 
 When starting work on a new feature, branch off from the develop branch.
 
-`jszvksz`
+`$ git checkout -b myfeature develop
+Switched to a new branch "myfeature"`
