@@ -14,7 +14,9 @@ Finished features may be merged into the develop branch to definitely add them t
 > Switched to branch 'develop'
 
 `$ git merge --no-ff myfeature`
+> Updating ea1b82a..05e9557
 
 `$ git branch -d myfeature`
+> Deleted branch myfeature (was 05e9557)
 
 `$ git push origin develop`
