@@ -1,1 +1,1 @@
-perfection is not attainable but when we chase perfection we can catch excellence. ~vince Lombardi
+perfection is not attainable but when we chase perfection we can catch excellence. ~Vince Lombardi
