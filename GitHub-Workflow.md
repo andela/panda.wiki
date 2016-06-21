@@ -60,5 +60,13 @@ All Hot Fix branches should adopt a prefix _hotfix-_ followed by issue number:
 
 > hotfix-`<issues-number>`
 
+### Commit Messeges
 
+You can tag your commits to Tracker stories. The syntax for your commit message is pretty simple. Add the following at the end of your commit message:
 
+> [(Finishes|Fixes|Delivers) #TRACKER_STORY_ID]
+
+So, for example if you just fixed a CSS bug for story `#109683950`, your commit might look like this:
+`<The commit message>[...]`
+
+> CSS bug fixed [Finishes #109683950]
