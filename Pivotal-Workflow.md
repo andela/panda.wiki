@@ -1,12 +1,10 @@
 We use Pivotal Tracker as our project management tool. Our workflow for Pivotal Tracker is as follows.
 
 ## Story Creation
-The facilitator is responsible for the direction of the project and hence creation of most stories on Pivotal Tracker. Team members are encouraged to create their own stories to solve issues when they arise and are not present among current stories. It is crucial to fill all details of the story, but most importantly specify the tasks under the story.   
+The facilitator is responsible for the direction of the project and hence creation of most stories on Pivotal Tracker. Team members are encouraged to create their own stories to solve issues when they arise and are not present among current stories. It is crucial to fill all details of the story, but most importantly specify the tasks under the story.  
 
 All stories should follow the **INVEST** model:   
   
-
-***
 **I**ndependent   - Can be released without dependencies.   
 **N**egotiable   - Dev team can discuss and adapt it based on its value to the user.  
 **V**aluable   - Adds value to the user.   
@@ -59,8 +57,6 @@ Chores should include the following
 Template for a chore story
 ![chore](https://www.pivotaltracker.com/marketing_assets/blog/2016/03/0-OOjUazGYzekiGi6E-639237baa77fbddd3188fcfd09289c4bd0f37bf0edba33a69701e48c8d8a3c30.png)
  
-***
-
 ## Story Ownership
 The trainer is partially responsible for the assignment of stories on Pivotal Tracker. Team members are to take ownership of stories present in the backlog and icebox. 
 
