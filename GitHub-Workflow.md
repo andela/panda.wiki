@@ -6,14 +6,17 @@ The following is a summary of the GitHub workflow to be followed during developm
 
 These branches have an infinite lifetime:
 
-* main
+* master
 * develop
+* staging
 
 We consider **origin/master** to be the main branch where the source code of HEAD always reflects a production-ready state.
 
-We consider **origin/develop** to be the main branch where the source code of HEAD always reflects a state with the latest delivered development changes for the next release.
+We consider **origin/staging** to be the main branch where the source code of HEAD always reflects a state with the source code ready for testing for the next release.
 
-When the source code in the **develop** branch reaches a stable point and is ready to be released, all of the changes should be merged back into **master** somehow and then tagged with a release number. How this is done in detail will be discussed further on.
+When the source code in the **staging** branch reaches a stable point and is ready to be released, all of the changes should be merged into **master**  and then tagged with a release number.  
+
+We consider **origin/develop** to be the main branch where the source code of HEAD always reflects a state with the latest delivered development changes.
 
 ### Supporting branches
 
@@ -27,7 +30,42 @@ These branches have a limited lifetime. They aid in parallel development between
 
 When starting work on a new feature, branch off from the develop branch.
 
-`$ git checkout -b myfeature develop`
+1. First, and while in your develop branch (git checkout develop), pull in the most recent changes to update your ocal develop:   
+
+  ` $ git pull origin develop`
+
+1. Check out a feature branch   
+
+ `$ git checkout -b feature/myfeature`
+
+1. Do work in your feature branch, committing early and often. The commit messages should follow the following   structure:  
+  You should tag your commits to Tracker stories. Add the following at the end of your commit message:
+
+  > [(Finishes|Fixes|Delivers) #TRACKER_STORY_ID]
+
+  So, for example if you just fixed a CSS bug for story `#109683950`, your commit might look like this:
+  `<The commit message>[...]`
+
+  > CSS bug fixed [Finishes #109683950]  
+
+1. Rebase frequently to incorporate upstream changes. This is to prevent your branch from diverging significantly:   
+
+  `$ git fetch origin develop`  
+  `$ git rebase origin/develop`  
+   
+
+  or alternatively do the following:  
+ 
+  `$ git checkout master`  
+  `$ git pull`  
+  `$ git checkout 3275-add-commenting`  
+  `$ git rebase master` 
+
+1. Finally, push your changes to the feature branch:  
+ 
+   `$ git push origin feature/myfeature`  
+
+The procedure is the same for bug fixes branches only that the name of the branch is preceded with `hotfix`.
 
 ### Incorporating a finished feature on develop 
 
@@ -36,21 +74,15 @@ Finished features may be merged into the develop branch to definitely add them t
 `$ git checkout develop`
 > Switched to branch 'develop'
 
-`$ git merge --no-ff myfeature`
+`$ git merge --no-ff feature/myfeature`
 > Updating ea1b82a..05e9557
 
-`$ git branch -d myfeature`
-> Deleted branch myfeature (was 05e9557)
+`$ git branch -d feature/myfeature`
+> Deleted branch feature/myfeature (was 05e9557)
 
 `$ git push origin develop`
 
 ### Naming conventions
-
-Our branch structure will be as follows:
-
-* master
-* develop
-* staging
 
 All feature branches should adopt a prefix _feature/_followed by the branch or feature name:
 
@@ -60,13 +92,3 @@ All Hot Fix branches should adopt a prefix _hotfix-_ followed by issue number:
 
 > hotfix-`<issues-number>`
 
-### Commit Messeges
-
-You can tag your commits to Tracker stories. The syntax for your commit message is pretty simple. Add the following at the end of your commit message:
-
-> [(Finishes|Fixes|Delivers) #TRACKER_STORY_ID]
-
-So, for example if you just fixed a CSS bug for story `#109683950`, your commit might look like this:
-`<The commit message>[...]`
-
-> CSS bug fixed [Finishes #109683950]
